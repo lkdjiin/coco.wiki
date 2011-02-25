@@ -1,0 +1,55 @@
+= Welcome to the coco wiki!
+
+== Install coco
+Download it and type
+ rake install
+
+Maybe you need to be root ! (I use {rvm}[http://rvm.beginrescueend.com/] so I don't)
+
+== Use coco
+Require the coco library at the very beginning of your tests:
+ require 'coco'
+Usually you do this only once, by putting this line in an helper_spec.rb, or test_helper.rb (or whatever you nammed it).
+
+== View report
+After your tests, coco will display a short report in the console window, like this one:
+
+ $ rake test
+ [...]
+ 26 examples, 0 failures
+ 0% /home/xavier/devel/ruby/prunille/lib/prunille/iprune.rb
+ 0% /home/xavier/devel/ruby/prunille/lib/prunille/iprune/iprune.rb
+ 46% /home/xavier/devel/ruby/prunille/lib/prunille/parser/prunille.rb
+ $
+
+By default, a file is reported only if its coverage's percentage is under 90%.
+
+If there is some files reported in the console, coco will create a <tt>coverage/</tt> folder at the root of the project.
+Browse the <tt>coverage/index.html</tt> to access a line by line report.
+
+<b>Be careful !</b> Any <tt>coverage</tt> folder at the root of your project will be deleted without warning !
+
+<em>Note: files with a coverage of 0% are only listed in index.html ; there is no line by line report for such files.</em>
+
+== Configure coco
+Configuration is done via a YAML file. You can configure the percentage <b>threeshold</b> and the <b>directories</b> from where coco will search for untested source files.
+
+By default, threeshold is set to <tt>90</tt> and directories is set to <tt>'lib'</tt>.
+
+To change the default coco configuration, put a <tt>.coco</tt> file at the root of your project.
+
+<b>Example 1</b>: content of the <tt>.coco</tt> file to set the threeshold to 80%
+ :threeshold: 80
+
+<b>Example 2</b>: content of the <tt>.coco</tt> file to set the directories to 'lib' and "ext'
+ :directories: 
+ - lib
+ - ext
+
+<b>Example 3</b>: threeshold to 80% and directories to 'lib' and "ext'
+ :threeshold: 80
+ :directories: 
+ - lib
+ - ext
+
+<em>Note: YAML is very punctilious with the syntax. In particular, paid attention to not put any leading spaces or tab at all.</em>
