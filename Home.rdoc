@@ -1,7 +1,10 @@
 = Welcome to the coco wiki!
 
 == Install coco
-Download it and type
+With rubygem:
+ gem install coco
+
+Or download the sources and type
  rake install
 
 Maybe you need to be root ! (I use {rvm}[http://rvm.beginrescueend.com/] so I don't)
