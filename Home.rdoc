@@ -65,3 +65,7 @@ To change the default coco configuration, put a <tt>.coco</tt> file at the root 
  - lib/project/file2.rb
 
 <em>Note: YAML is very punctilious with the syntax. In particular, paid attention to not put any leading spaces or tab at all.</em>
+
+<b>Example 5</b>: You can exclude a whole directory from the report:
+ :excludes:
+ - config/initializers
