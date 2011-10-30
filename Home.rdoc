@@ -1,18 +1,15 @@
 = Welcome to the coco wiki!
 
 == Install coco
-With rubygem:
+
  gem install coco
 
-Or download the sources and type
- rake install
-
-Maybe you need to be root ! (I use {rvm}[http://rvm.beginrescueend.com/] so I don't)
+Maybe you need to be root! (I use {rvm}[http://rvm.beginrescueend.com/] so I don't)
 
 == Use coco
 Require the coco library at the very beginning of your tests:
  require 'coco'
-Usually you do this only once, by putting this line in an helper_spec.rb, or test_helper.rb (or whatever you nammed it).
+Usually you do this only once, by putting this line in an spec_helper.rb, or test_helper.rb (or whatever you named it).
 
 == View report
 After your tests, coco will display a short report in the console window, like this one:
@@ -40,6 +37,7 @@ Configuration is done via a YAML file. You can configure:
 * <b>threeshold</b>: the percentage threeshold
 * <b>directories</b>: the directories from where coco will search for untested source files
 * <b>excludes</b>: a list of files to exclude from the report
+* <b>single_line_report</b>: the report's style
 
 By default, threeshold is set to <tt>90</tt> and directories is set to <tt>'lib'</tt>.
 
@@ -69,3 +67,12 @@ To change the default coco configuration, put a <tt>.coco</tt> file at the root 
 <b>Example 5</b>: You can exclude a whole directory from the report:
  :excludes:
  - config/initializers
+
+<b>Example 6</b>: Sometimes you don't want to see every uncovered files at every spec run. You can set the <tt>single_line_report</tt> variable as follow:
+  :single_line_report: true
+With such a configuration, the report could look like that:
+ $ rake spec
+ [...]
+ 26 examples, 0 failures
+ Some files are uncovered
+ $
