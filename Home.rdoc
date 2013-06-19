@@ -1,16 +1,7 @@
 = Welcome to the coco wiki!
 
-== Configure coco
-Configuration is done via a YAML file. You can configure:
+== Configuration examples
 
-* <b>threeshold</b>: the percentage threeshold
-* <b>directories</b>: the directories from where coco will search for untested source files
-* <b>excludes</b>: a list of files to exclude from the report
-* <b>single_line_report</b>: the report's style
-
-By default, threeshold is set to <tt>90</tt> and directories is set to <tt>'lib'</tt>.
-
-To change the default coco configuration, put a <tt>.coco</tt> file at the root of your project.
 
 <b>Example 1</b>: content of the <tt>.coco</tt> file to set the threeshold to 80%
  :threeshold: 80
