@@ -3,10 +3,10 @@
 == Configuration examples
 
 
-<b>Example 1</b>: content of the <tt>.coco</tt> file to set the threeshold to 80%
+<b>Example 1</b>: content of the <tt>.coco.yml</tt> file to set the threeshold to 80%
  :threeshold: 80
 
-<b>Example 2</b>: content of the <tt>.coco</tt> file to set the directories to 'lib' and "ext'
+<b>Example 2</b>: content of the <tt>.coco.yml</tt> file to set the directories to 'lib' and "ext'
  :directories: 
  - lib
  - ext
