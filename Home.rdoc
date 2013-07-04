@@ -4,7 +4,7 @@
 
 
 <b>Example 1</b>: content of the <tt>.coco.yml</tt> file to set the threshold to 80%
- :threeshold: 80
+ :threshold: 80
 
 <b>Example 2</b>: content of the <tt>.coco.yml</tt> file to set the directories to 'lib' and "ext'
  :directories: 
@@ -12,7 +12,7 @@
  - ext
 
 <b>Example 3</b>: threshold to 80% and directories to 'lib' and "ext'
- :threeshold: 80
+ :threshold: 80
  :directories: 
  - lib
  - ext
